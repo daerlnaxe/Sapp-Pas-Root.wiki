@@ -1,4 +1,14 @@
-## 
+## English
+ - [Description](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Description-(EN))
+ - [Help](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Help-(EN))
+ - [Development](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Description-(EN))
+## Français
+ - Description
+ - Aide
+ - Développement
+## Screenshots
+## [Personal-Notes / Notes personnelles](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Personal-notes)
+
 ## Versions
 ### 2.0.1.0 27/04/2021
 - Bugfixes on the part that modify paths of the games. Before you cannot change paths if there was a part containing the root path, now it's doesn't write if the root used equals the part to replace. 
