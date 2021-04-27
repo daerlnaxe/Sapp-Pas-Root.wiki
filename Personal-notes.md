@@ -1,6 +1,7 @@
 # Todo
 - [ ] Add a new mode for games paths 'Forced SubFolders', validity wrong if path point to the root for app folders and/or additionnal apps.
 - [ ] When stop copy, say copy successfull.
+- [ ] Passer la configuration en json
 - [x] L'upgrade total ne se fait pas
 - [x] See if 100ms pause is useful
 - [x] Modified starting folder for migration (2.0.0.4)
