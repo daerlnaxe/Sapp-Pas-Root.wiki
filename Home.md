@@ -1,16 +1,16 @@
-# Menu
-## English
+## Menu
+### English
  - [Description](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Description-(EN))
  - [Help](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Help-(EN))
  - [Development](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Development-(EN))
-## Français
+### Français
  - Description
  - Aide
  - Développement
-## Screenshots
-## [Personal-Notes / Notes personnelles](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Personal-notes)
+### Screenshots
+### [Personal-Notes / Notes personnelles](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Personal-notes)
 
-# Historic of Versions
+## Historic of Versions
 ### Alpha 2.0.1.0 27/04/2021
 
 ### Alpha 2.0.0.3
