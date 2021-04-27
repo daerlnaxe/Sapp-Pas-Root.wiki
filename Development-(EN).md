@@ -10,6 +10,7 @@
 - Bugfixes on the part that modify paths of the games. Before you cannot change paths if there was a part containing the root path, now it's doesn't write if the root used equals the part to replace. 
 - Show a circle for each path
 - Copy between folders achieved.
+- Manuals, musics, videos are in KeepSubFolder mode.
 
 ### 2.0.0.3 (Alpha)
 - Corrections on the part to modify game paths:
