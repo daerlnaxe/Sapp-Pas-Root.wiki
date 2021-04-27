@@ -6,13 +6,13 @@
 - Hermes - new system for log (still in progress and testing)
 
 ## Versions
-### 2.0.1.0 27/04/2021
+### Alpha 2.0.1.0 (27/04/2021)
 - Bugfixes on the part that modify paths of the games. Before you cannot change paths if there was a part containing the root path, now it's doesn't write if the root used equals the part to replace. 
 - Show a circle for each path
 - Copy between folders achieved.
 - Manuals, musics, videos are in KeepSubFolder mode.
 
-### 2.0.0.3 (Alpha)
+### Alpha 2.0.0.3 (09/03/2021)
 - Corrections on the part to modify game paths:
   * Additionnal paths modified
   * Correction to verify path validity for Forced Mode
@@ -21,7 +21,7 @@
 ### 2.0.0.1 (Alpha)
 - BugFix: Launchbox uses a 4.7.2 of Drawing.Common.dll DxTBoxCore uses 5.0.0. Recompilation of DxTBoxCore with a previous version of the Compatibility package (3.1.1) and installation of the nugget System.Drawing.Common for the plugin in 4.7.2 version.
 
-### 2.0.0.0 (Alpha)
+### Alpha 2.0.0.0 (02/03/2021)
 - Based on previous plugin created with Forms
 - .Net Core/.Net Standard / WPF
 - Migration methods for files added, this part is in testing.
