@@ -1,0 +1,10 @@
+## Features (description in progress):
+- You can change all the paths used by the platform just by specify a root.
+- You can change paths used by games to follow your modification after modified the paths used by the platform.
+    * Test if games has paths corresponding to what it should be have.
+    * A big cross or tick if game has all paths corrects.
+    * Show a circle for each path to help to understand why game is not ok.
+- You can copy games, images, manuals, musics, videos between two folders.
+    * Ask if conflict and size or hash are differents.
+    * Pass automatically if hash are the same.
+    * Verification after copy.
