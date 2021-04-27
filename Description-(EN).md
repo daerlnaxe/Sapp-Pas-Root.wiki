@@ -4,6 +4,7 @@
     * Test if games has paths corresponding to what it should be have.
     * A big cross or tick if game has all paths corrects.
     * Show a circle for each path to help to understand why game is not ok.
+    * Manuals, musics, videos are in KeepSubFolder mode because of "videos" that use now "ThemeVideo".
 - You can copy games, images, manuals, musics, videos between two folders.
     * Ask if conflict and size or hash are differents.
     * Pass automatically if hash are the same.
