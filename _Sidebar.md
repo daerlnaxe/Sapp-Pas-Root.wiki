@@ -1,3 +1,4 @@
+# [Home](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki)
 ## English
  - [Description](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Description-(EN))
  - [Help](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Help-(EN))
