@@ -1,9 +1,10 @@
 ## English
- - Description
- - Help
- - Development
+ - [Description](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Description-(EN))
+ - [Help](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Help-(EN))
+ - [Development](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Description-(EN))
 ## Français
  - Description
  - Aide
  - Développement
+## Screenshots
 ## [Personal-Notes / Notes personnelles](https://github.com/daerlnaxe/Sapp-Pas-Root/wiki/Personal-notes)
