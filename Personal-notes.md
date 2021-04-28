@@ -1,4 +1,7 @@
 # Todo
+- [ ] Copy module doesn't show when it finished
+- [ ] Migrate window need a resize.
+- [ ] No message shown when selecting source.
 - [ ] Add a new mode for games paths 'Forced SubFolders', validity wrong if path point to the root for app folders and/or additionnal apps.
 - [ ] When stop copy, say copy successfull.
 - [ ] Passer la configuration en json
