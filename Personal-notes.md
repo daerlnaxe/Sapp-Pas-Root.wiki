@@ -1,4 +1,5 @@
 # Todo
+- [ ] Change folders, try to avoid to create folder if empty content ?
 - [ ] Copy module doesn't show when it finished
 - [ ] Migrate window need a resize.
 - [ ] No message shown when selecting source.
