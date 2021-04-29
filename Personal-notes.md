@@ -4,7 +4,7 @@
 - Migrate is moved from contextual menu to menu "Plus".
 
 ### Todo
-- [ ] Change folders, try to avoid to create folder if empty content ?
+- [ ] ~~Change folders, try to avoid to create folder if empty content ?~~
 - [x] Copy module doesn't show when it finished
 - [x] Migrate window need a resize.
 - [ ] Split Models to have a "Core".
