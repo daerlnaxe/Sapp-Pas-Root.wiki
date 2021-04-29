@@ -5,8 +5,6 @@
 
 ### Todo
 - [ ] ~~Change folders, try to avoid to create folder if empty content ?~~
-- [x] Copy module doesn't show when it finished
-- [x] Migrate window need a resize.
 - [ ] Split Models to have a "Core".
 - [ ] No message shown when selecting source.
 - [ ] Migrate, change source by something like select a folder with platform. No need to have all the subfolders
