@@ -2,6 +2,7 @@
 - BugFix: Copy change status when done.
 - Window migrate has a higher height.
 - Migrate is moved from contextual menu to menu "Plus".
+- Migrate source destination modified to follow the algorithmm modification
 
 ### Todo
 - [ ] ~~Change folders, try to avoid to create folder if empty content ?~~
