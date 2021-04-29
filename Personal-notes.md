@@ -4,6 +4,7 @@
 - Migrate is moved from contextual menu to menu "Plus".
 - Migrate source destination modified to follow the algorithmm modification
 - Migrate Modifications to have a sentence inviting to select
+- ListPlatform: Keep element platform before modifications
 
 ### Todo
 - [ ] ~~Change folders, try to avoid to create folder if empty content ?~~
