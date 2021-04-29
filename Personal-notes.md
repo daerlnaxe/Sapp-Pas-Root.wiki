@@ -5,6 +5,9 @@
 - Migrate source destination modified to follow the algorithmm modification
 - Migrate Modifications to have a sentence inviting to select
 - ListPlatform: Keep element platform before modifications
+- Change games paths: Rewrited KeepSubfolder Mode.
+- Change games paths: Added possibility to remove part of folder.
+
 
 ### Todo
 - [ ] ~~Change folders, try to avoid to create folder if empty content ?~~
