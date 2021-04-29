@@ -1,14 +1,9 @@
 # Todo
 - [ ] Change folders, try to avoid to create folder if empty content ?
-- [ ] Copy module doesn't show when it finished
-- [ ] Migrate window need a resize.
+- [x] Copy module doesn't show when it finished
+- [x] Migrate window need a resize.
 - [ ] No message shown when selecting source.
 - [ ] Migrate, change source by something like select a folder with platform. No need to have all the subfolders
 - [ ] Add a new mode for games paths 'Forced SubFolders', validity wrong if path point to the root for app folders and/or additionnal apps.
 - [ ] When stop copy, say copy successfull.
 - [ ] Passer la configuration en json
-- [x] L'upgrade total ne se fait pas
-- [x] See if 100ms pause is useful
-- [x] Modified starting folder for migration (2.0.0.4)
-- [x] Remove 500ms pause on migration part. (2.0.0.4)
-- [x] Correction for DxLocalTransf, there were an error for special char in the path (2.0.0.4)
