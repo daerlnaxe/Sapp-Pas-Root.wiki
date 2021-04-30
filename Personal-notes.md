@@ -1,3 +1,8 @@
+### Tests:
+- Perfect test on platform with relative links based on parallel structure of
+directories (platforms paths modified, games paths modified, copy element to the new stucture)
+- Several during work on program.
+
 ### Work in progress
 - BugFix: Copy change status when done.
 - Window migrate has a bigger height.
