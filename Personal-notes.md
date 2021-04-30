@@ -4,7 +4,7 @@
 - Migrate is moved from contextual menu to menu "Plus".
 - Migrate source destination modified to follow the algorithmm modification
 - Migrate Modifications to have a sentence inviting to select
-- ListPlatform: Keep element platform before modifications
+- ListPlatform: Keep element platform before modifications (will all paths)
 - Change games paths: Rewrited KeepSubfolder Mode.
 - Change games paths: Added possibility to remove part of folder.
 - Change platform paths: Modified to support Theme Video
