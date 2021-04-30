@@ -10,6 +10,7 @@
 - Change platform paths: Modified to support Theme Video
 - Objet that contains platform paths uses Theme Video now (Enumerators modified).
 - BugFix: In Modify platform paths, browse button reinitialize error now.
+- New module for copy files from old paths to new paths... Available ONLY if you just modified a platform, option is disabled if not, there is a panel to see operations but user has nothing to do except click on proceed.
 
 
 ### Todo
