@@ -8,7 +8,7 @@
 - Change games paths: Rewrited KeepSubfolder Mode.
 - Change games paths: Added possibility to remove part of folder.
 - Change platform paths: Modified to support Theme Video
-- Objet that contains platform paths uses Theme Video now.
+- Objet that contains platform paths uses Theme Video now (Enumerators modified).
 
 ### Todo
 - [ ] ~~Change folders, try to avoid to create folder if empty content ?~~
