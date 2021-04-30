@@ -19,6 +19,7 @@ directories (platforms paths modified, games paths modified, copy element to the
 
 
 ### Todo
+- [ ] Games Path modifier (asynchrone)
 - [ ] ~~Change folders, try to avoid to create folder if empty content ?~~
 - [ ] Split Models to have a "Core".
 - [ ] Add a new mode for games paths 'Forced SubFolders', validity wrong if path point to the root for app folders and/or additionnal apps.
