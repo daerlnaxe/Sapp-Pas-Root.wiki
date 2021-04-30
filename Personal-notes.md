@@ -7,7 +7,7 @@
 - ListPlatform: Keep element platform before modifications
 - Change games paths: Rewrited KeepSubfolder Mode.
 - Change games paths: Added possibility to remove part of folder.
-
+- Change platform paths: Modified to support Theme Video
 
 ### Todo
 - [ ] ~~Change folders, try to avoid to create folder if empty content ?~~
