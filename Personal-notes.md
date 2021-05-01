@@ -17,7 +17,8 @@ directories (platforms paths modified, games paths modified, copy element to the
 - BugFix: In Modify platform paths, browse button reinitialize error now.
 - New module for copy files from old paths to new paths... Available ONLY if you just modified a platform, option is disabled if not, there is a panel to see operations but user has nothing to do except click on proceed.
 - Change game paths: Option to save state of Additionnal application.
-
+- Change game paths: Code splitted and migration to asynchronous system.
+- Change game paths: enhancement & correction for simulation (about visibility)
 
 
 ### Todo
