@@ -21,7 +21,7 @@ directories (platforms paths modified, games paths modified, copy element to the
 - Change game paths: enhancement & correction for simulation (about visibility)
 - Change game paths: split for "check" and "tomodify" booleans, one is only visual and used by simulation, the other is for the algorithm.
 - Change game paths: tri alphabétique
-- Change game paths: Remove game with no title.
+- Change game paths: Remove games with no title.
 
 ### Todo
 - [ ] Games Path modifier (asynchrone)
