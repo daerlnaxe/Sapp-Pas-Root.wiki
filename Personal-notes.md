@@ -19,7 +19,7 @@ directories (platforms paths modified, games paths modified, copy element to the
 - Change game paths: Option to save state of Additionnal application.
 - Change game paths: Code splitted and migration to asynchronous system.
 - Change game paths: enhancement & correction for simulation (about visibility)
-- Change game paths: split for "check" and "tomodify" booleans, one is only visual and used by simulation, the other is for algorithm.
+- Change game paths: split for "check" and "tomodify" booleans, one is only visual and used by simulation, the other is for the algorithm.
 
 ### Todo
 - [ ] Games Path modifier (asynchrone)
