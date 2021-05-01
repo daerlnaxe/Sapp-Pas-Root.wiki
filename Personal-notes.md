@@ -1,6 +1,7 @@
 ### Tests:
 - Perfect test on platform with relative links based on parallel structure of
 directories (platforms paths modified, games paths modified, copy element to the new stucture)
+- Perfect test on platform with relative links bases on LaunchBox Structure
 - Several during work on program.
 
 ### Work in progress
