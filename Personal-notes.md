@@ -25,6 +25,7 @@ directories (platforms paths modified, games paths modified, copy element to the
 - Change game paths: Remove games with no title.
 
 ### Todo
+- [ ] Bug on capitalize compareason (see NEC/Nec)
 - [ ] Game path modifier little bug about textbox and simulate button
 - [x] Games Path modifier (asynchrone)
 - [ ] ~~Change folders, try to avoid to create folder if empty content ?~~
