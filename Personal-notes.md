@@ -23,9 +23,10 @@ directories (platforms paths modified, games paths modified, copy element to the
 - Change game paths: split for "check" and "tomodify" booleans, one is only visual and used by simulation, the other is for the algorithm.
 - Change game paths: tri alphabétique
 - Change game paths: Remove games with no title.
+- Change game paths: bugfixes on a boolean blocking modifications when media was good but not the application.
 
 ### Todo
-- [ ] Bug on capitalize compareason (see NEC/Nec)
+
 - [ ] Game path modifier little bug about textbox and simulate button
 - [x] Games Path modifier (asynchrone)
 - [ ] ~~Change folders, try to avoid to create folder if empty content ?~~
