@@ -24,6 +24,10 @@ directories (platforms paths modified, games paths modified, copy element to the
 - Change game paths: tri alphabétique
 - Change game paths: Remove games with no title.
 - Change game paths: bugfixes on a boolean blocking modifications when media was good but not the application.
+- En test:
+    - Modifications des algorithmes de recherche de fichier
+    - Sécurité pour la recherche sur les dossier d'images
+
 
 ### Todo
 
