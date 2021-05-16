@@ -29,7 +29,7 @@ directories (platforms paths modified, games paths modified, copy element to the
 - Sécurités pour la recherche sur les dossier d'images (sécurité sur le path, sécurité sur le répertoire)
 - Sécurités pour predict (sécurité sur le path, sécurité pour le répertoire)
 - Retrait de la méthode servant d'interface avec predict pour récupérer les cheats codes.
-- Tout media avec la clé ID du jeu est récupéré
+- Tout media dont le nom comporte la clé ID du jeu est récupéré
 - En test:
     * Modification sur la fenêtre de résultat pour inclure des fichiers éligibles en suggestion.
 
