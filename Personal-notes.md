@@ -25,9 +25,11 @@ directories (platforms paths modified, games paths modified, copy element to the
 - Change game paths: Remove games with no title.
 - Change game paths: bugfixes on a boolean blocking modifications when media was good but not the application.
 - En test:
+    - Mise en place d'un système avec plusieurs possibilités de recherche de noms de fichier, mode strict.
     - Modifications des algorithmes de recherche de fichier
     - Sécurités pour la recherche sur les dossier d'images (sécurité sur le path, sécurité sur le répertoire)
     - Sécurités pour predict (sécurité sur le path, sécurité pour le répertoire)
+    - Retrait de la méthode servant d'interface avec predict pour récupérer les cheats codes.
 
 ### Todo
 
