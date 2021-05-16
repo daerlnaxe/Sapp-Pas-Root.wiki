@@ -26,8 +26,8 @@ directories (platforms paths modified, games paths modified, copy element to the
 - Change game paths: bugfixes on a boolean blocking modifications when media was good but not the application.
 - En test:
     - Modifications des algorithmes de recherche de fichier
-    - Sécurité pour la recherche sur les dossier d'images (sécurité sur le path, sécurité sur le répertoire)
-
+    - Sécurités pour la recherche sur les dossier d'images (sécurité sur le path, sécurité sur le répertoire)
+    - Sécurités pour predict (sécurité sur le path, sécurité pour le répertoire)
 
 ### Todo
 
