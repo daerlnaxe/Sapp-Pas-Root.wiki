@@ -30,7 +30,7 @@ directories (platforms paths modified, games paths modified, copy element to the
 - Sécurités pour predict (sécurité sur le path, sécurité pour le répertoire)
 - Retrait de la méthode servant d'interface avec predict pour récupérer les cheats codes.
 - En test:
-    * Modification sur la fenêtre de résultat pour inclure des fichiers éligibles
+    * Modification sur la fenêtre de résultat pour inclure des fichiers éligibles en suggestion.
 
 ### Todo
 
