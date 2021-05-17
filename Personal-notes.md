@@ -2,8 +2,6 @@
 - Test on platform with relative links based on parallel structure of
 directories (platforms paths modified, games paths modified, copy element to the new stucture): perfect
 - Test on platform with relative links bases on LaunchBox Structure: perfect
-- Test with a rooted game: perfect
-- Test with a game using relative links with the structure like (x:\Main Folder\[categ]\[System Name]): perfect
 
 ### Work in progress
 - BugFix: Copy change status when done.
@@ -25,15 +23,8 @@ directories (platforms paths modified, games paths modified, copy element to the
 - Change game paths: tri alphabétique
 - Change game paths: Remove games with no title.
 - Change game paths: bugfixes on a boolean blocking modifications when media was good but not the application.
-- Mise en place d'un système avec plusieurs possibilités de recherche de noms de fichier, mode strict.
-- Modifications des algorithmes de recherche de fichier
-- Sécurités pour la recherche sur les dossier d'images (sécurité sur le path, sécurité sur le répertoire)
-- Sécurités pour predict (sécurité sur le path, sécurité pour le répertoire)
-- Retrait de la méthode servant d'interface avec predict pour récupérer les cheats codes.
-- Tout media dont le nom comporte la clé ID du jeu est récupéré
-- New window to preview files before to copy with research
-- Bugfix: PackMeRes, open tmp folder could not open the directory because of a comma in the path.
-- Bugfix: PackMeRes, open cheat code with the embedded editor.
+
+
 
 ### Todo
 
