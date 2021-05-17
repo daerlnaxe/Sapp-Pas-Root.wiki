@@ -3,6 +3,7 @@
 directories (platforms paths modified, games paths modified, copy element to the new stucture)
 - Perfect test on platform with relative links bases on LaunchBox Structure
 - Several during work on program.
+- Need to test again with a rooted game.
 
 ### Work in progress
 - BugFix: Copy change status when done.
