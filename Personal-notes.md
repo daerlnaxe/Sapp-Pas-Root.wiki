@@ -30,8 +30,8 @@ directories (platforms paths modified, games paths modified, copy element to the
 - Sécurités pour predict (sécurité sur le path, sécurité pour le répertoire)
 - Retrait de la méthode servant d'interface avec predict pour récupérer les cheats codes.
 - Tout media dont le nom comporte la clé ID du jeu est récupéré
-- En test:
-    * Modification sur la fenêtre de résultat pour inclure des fichiers éligibles en suggestion.
+- New window to preview files before to copy with research
+- Bugfix: PackMeRes, open tmp folder could not open the directory because of a comma in the path.
 
 ### Todo
 
