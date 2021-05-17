@@ -32,6 +32,7 @@ directories (platforms paths modified, games paths modified, copy element to the
 - Tout media dont le nom comporte la clé ID du jeu est récupéré
 - New window to preview files before to copy with research
 - Bugfix: PackMeRes, open tmp folder could not open the directory because of a comma in the path.
+- Bugfix: PackMeRes, open cheat code with the embedded editor.
 
 ### Todo
 
