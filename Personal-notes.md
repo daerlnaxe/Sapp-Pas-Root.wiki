@@ -1,9 +1,9 @@
-### Tests:
-- Perfect test on platform with relative links based on parallel structure of
-directories (platforms paths modified, games paths modified, copy element to the new stucture)
-- Perfect test on platform with relative links bases on LaunchBox Structure
-- Several during work on program.
-- Need to test again with a rooted game.
+### Protocole de Tests 17/05/2021:
+- Test on platform with relative links based on parallel structure of
+directories (platforms paths modified, games paths modified, copy element to the new stucture): perfect
+- Test on platform with relative links bases on LaunchBox Structure: perfect
+- Test with a rooted game: perfect
+- Test with a game using relative links with the structure like (x:\Main Folder\[categ]\[System Name]): perfect
 
 ### Work in progress
 - BugFix: Copy change status when done.
